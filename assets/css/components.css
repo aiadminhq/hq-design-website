@@ -344,13 +344,17 @@ a.hq-card:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: var(--space-lg);
+  align-items: start;
   counter-reset: hq-step;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 .hq-step {
-  display: grid;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
   gap: var(--space-sm);
   counter-increment: hq-step;
 }
@@ -358,6 +362,7 @@ a.hq-card:hover {
   content: counter(hq-step, decimal-leading-zero);
   display: grid;
   place-items: center;
+  flex: 0 0 48px;
   width: 48px;
   height: 48px;
   border: var(--stroke-component) solid var(--color-border-strong);
@@ -366,6 +371,10 @@ a.hq-card:hover {
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   color: var(--color-accent-text);
+}
+.hq-step__title,
+.hq-step__body {
+  margin: 0;
 }
 .hq-step__title {
   font-weight: var(--weight-bold);
