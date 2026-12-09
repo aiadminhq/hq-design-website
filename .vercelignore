@@ -1,0 +1,33 @@
+# Dev-only files stay in git for tooling, but are not uploaded.
+# A request for an ignored path returns 404.
+# .vercelignore replaces .gitignore for CLI uploads, so local junk is listed too.
+
+node_modules
+.env
+.env.*
+!.env.example
+logs
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+dist
+build
+.cache
+*.tsbuildinfo
+.workflow
+.process
+coverage
+.claude
+
+# Ignore the repo root, then allow the public site back in.
+/*
+!projects
+!zh
+!assets
+!*.html
+!sitemap.xml
+!robots.txt
+!llms.txt
+!vercel.json

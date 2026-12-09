@@ -14,9 +14,6 @@
   "burger-ray": {
     "compliant": "sheets/burger-ray-compliant.jpg"
   },
-  "csun": {
-    "compliant": "sheets/csun-compliant.jpg"
-  },
   "epicstech-10f": {
     "noncompliant": "sheets/epicstech-10f-noncompliant.jpg",
     "compliant": "sheets/epicstech-10f-compliant.jpg"

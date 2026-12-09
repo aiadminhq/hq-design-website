@@ -46,10 +46,6 @@
         "alt": "SECOM"
       },
       {
-        "name": "志聖工業",
-        "alt": "C.SUN"
-      },
-      {
         "name": "復興空廚",
         "alt": "TransAsia Catering"
       },
@@ -73,7 +69,6 @@
   },
   "featuredProjects": [
     "secom-nangang-complex",
-    "csun",
     "aiontech",
     "kimpton"
   ],

@@ -63,7 +63,6 @@ P0、P1 均待原始素材。已檢查靜態站與 `web/public`，現有額外�
 
 | 項目 | 原因 |
 |---|---|
-| `csun`（志聖） | main 已下架（PR #70）；`web/` 內有 4 張圖，待客戶核可 |
 | 8 個 `web/` 新專案（`guochan-office`、`guochan-showroom`、`secom-reception`、`longteng-travel`、`transasia-bakery-dayuan`、`transasia-bakery-chunri`、`budaejjigae`、`burger-ray`） | 照片已優化並看過皆乾淨（實拍），但 main 沒有這些專案頁、文字資料也未核可，故不加入 |
 | `zhongbao-nangang` | 孤兒頁（115 張簡報截圖），不在列表與 sitemap，未動 |
 
