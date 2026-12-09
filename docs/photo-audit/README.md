@@ -33,7 +33,6 @@
 | — | airport-lounges | `airport-lounges` | 0 | 0 | 0 | 0 | — |  |
 | — | budaejjigae | `budaejjigae` | 4 | 3 | 1 | 0 | — | [規格偏離](non-compliant.md#budaejjigae) · [成果](#budaejjigae) |
 | — | burger-ray | `burger-ray` | 4 | 4 | 0 | 0 | — | [成果](#burger-ray) |
-| — | csun | `csun` | 0 | 0 | 0 | 0 | — | [成果](#csun) |
 | — | Epic Tech | `epicstech-10f` | 6 | 6 | 0 | 0 | — | [不合格集](non-compliant.md#epicstech-10f) · [成果](#epicstech-10f) |
 | — | guochan-office | `guochan-office` | 4 | 4 | 0 | 0 | — | [成果](#guochan-office) |
 | — | guochan-showroom | `guochan-showroom` | 4 | 4 | 0 | 0 | — | [成果](#guochan-showroom) |
@@ -99,11 +98,6 @@
 <a id="burger-ray"></a>
 
 ![burger-ray compliant](sheets/burger-ray-compliant.jpg)
-
-### csun · `csun`
-<a id="csun"></a>
-
-![csun compliant](sheets/csun-compliant.jpg)
 
 ### Epic Tech · `epicstech-10f`
 <a id="epicstech-10f"></a>

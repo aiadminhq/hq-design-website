@@ -13,7 +13,7 @@
 
 1. **Figma 是投影片系統**：全部畫在 1920×1080 和 A4 上，字級是 18–220px，沒有手機版、沒有 nav／footer／表單。網站要用，必須先補「Web 規則」。
 2. **網站跟 Figma 差最大的是**：字體（Inter → Satoshi）、按鈕形狀（方角 4px → 膠囊 999px）、橘色（#C8410F → #ff4e2a／#cc3e22）。這三個一換，整站看起來就不一樣。
-3. **這台 Mac 上的 `main` 是舊的**：落後 GitHub 182 個 commit，而且還有志聖（csun）內容。之後動工一定要從 GitHub 的 `origin/main` 重新開一份乾淨的工作區，不能用這份。
+3. **這台 Mac 上的 `main` 是舊的**：落後 GitHub 182 個 commit，而且還有已下架客戶的內容。之後動工一定要從 GitHub 的 `origin/main` 重新開一份乾淨的工作區，不能用這份。
 
 ---
 
@@ -107,7 +107,7 @@
 
 - 共 59 個 `.html`：EN 主頁 8、EN 專案 20（其中 `zhongbao-nangang` 是孤兒頁）、zh 主頁 10、zh 專案 19、`_archive` 2。
 - **公開頁面是 56 頁**，不是 57：zh 是 29 頁不是 30（需要確認：Christian 心中的 30 頁是否包含別的頁）。
-- 志聖：origin/main **完全乾淨**，只剩 `vercel.json` 兩條 301 轉址。✅
+- 已下架客戶：origin/main **完全乾淨**，只剩 `vercel.json` 兩條 301 轉址。✅
 
 ### 2-2 樣式現況
 
@@ -145,9 +145,9 @@
 | hreflang             | 56 頁各 3 條                                       | ⚠️ `zh/office-relocation`、`zh/taipei-office-renovation` 不對稱 |
 | JSON-LD              | 只有 5 頁（首頁 Organization、FAQ ×2、relocation） | 本機有 27 頁版本，但沒上 GitHub                                 |
 | canonical／OG        | 57 頁齊全                                          | og:image 全站都是同一張 logo                                    |
-| sitemap.xml          | 56 條，無志聖                                      | ⚠️ PR #71 新頁還沒加進去                                        |
-| robots.txt／llms.txt | 正常，無志聖                                       | 沒有 llms-full.txt                                              |
-| vercel.json          | 只有 2 條志聖 301                                  | ✅                                                              |
+| sitemap.xml          | 56 條，無已下架客戶                                | ⚠️ PR #71 新頁還沒加進去                                        |
+| robots.txt／llms.txt | 正常，無已下架客戶                                 | 沒有 llms-full.txt                                              |
+| vercel.json          | 只有 2 條已下架客戶 301                            | ✅                                                              |
 | CI                   | `html-guard.yml`                                   | ⚠️ 沒檢查 `zh/projects/*.html`                                  |
 
 ---
@@ -268,7 +268,7 @@ PR #71（拆除還原服務頁）建議**先另外審完合併**，再把它的 
    - GA4、`ga4.js` 還在；Formspree action 沒變
    - hreflang 3 條、EN／zh 互相指到對方
    - JSON-LD、canonical、OG 內容和改之前一模一樣
-   - 全 repo 搜不到 `csun`／`C.SUN`／`志聖`（`vercel.json` 的轉址除外）
+   - 全 repo 搜不到已下架客戶的 slug 與名稱（`vercel.json` 的轉址除外）
    - `html-guard` CI 通過
 2. **畫面**：375／768／1280 三種寬度，改前改後截圖比對；用 Vercel Preview 網址看。
 3. **無障礙**：文字對比 ≥ 4.5:1、鍵盤 Tab 看得到外框、有「減少動態」設定時不亂動。
@@ -279,7 +279,7 @@ PR #71（拆除還原服務頁）建議**先另外審完合併**，再把它的 
 
 ## 6. 順手發現（不在本次範圍，建議另開任務）
 
-- 本機 `main` 落後 182 個 commit，且含志聖內容、`web/.next` 建置檔也有志聖字串。**絕對不能從這裡 push。**
+- 本機 `main` 落後 182 個 commit，且含已下架客戶內容、`web/.next` 建置檔也有該客戶字串。**絕對不能從這裡 push。**
 - PR #71 的 6 個新頁沒加進 `sitemap.xml`、`llms.txt`，也沒有連結進來。
 - `html-guard.yml` 沒檢查 `zh/projects/*.html`。
 - `projects/zhongbao-nangang.html` 孤兒頁還在 repo 裡。

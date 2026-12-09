@@ -59,12 +59,6 @@ burger-ray,burger-ray,portfolio-20260923-01.webp,other,compliant,True,detail-en;
 burger-ray,burger-ray,portfolio-20260923-02.webp,other,compliant,True,detail-en,1601,2400,1.499,341640,,,,keep,,assets/images/projects/burger-ray/portfolio-20260923-02.webp
 burger-ray,burger-ray,portfolio-20260923-03.webp,other,compliant,True,detail-en,2400,1601,1.499,371960,,,,keep,,assets/images/projects/burger-ray/portfolio-20260923-03.webp
 burger-ray,burger-ray,portfolio-20260923-04.webp,other,compliant,True,detail-en,2400,1601,1.499,287196,,,,keep,,assets/images/projects/burger-ray/portfolio-20260923-04.webp
-csun,csun,retouched-20260923-02.png,retouched,spec-gap,False,,1678,937,1.791,2525270,長邊 1678px < 2400px,檔案 2466 KB > 600 KB,,re-export（若有原始檔）或 search-replace,,assets/images/projects/csun/retouched-20260923-02.png
-csun,csun,retouched-20260923-02.webp,retouched,spec-gap,False,,1678,937,1.791,284530,長邊 1678px < 2400px,,,re-export（若有原始檔）或 search-replace,,assets/images/projects/csun/retouched-20260923-02.webp
-csun,csun,selected-20260923-01.jpg,ai-selected,compliant,False,,2560,1429,1.791,1187028,,檔案 1159 KB > 600 KB;建議 WebP,,keep,,assets/images/projects/csun/selected-20260923-01.jpg
-csun,csun,selected-20260923-01.webp,ai-selected,compliant,False,,2560,1429,1.791,361156,,,,keep,,assets/images/projects/csun/selected-20260923-01.webp
-csun,csun,selected-20260923-02.jpg,ai-selected,compliant,False,,2560,1429,1.791,1271739,,檔案 1241 KB > 600 KB;建議 WebP,,keep,,assets/images/projects/csun/selected-20260923-02.jpg
-csun,csun,selected-20260923-02.webp,ai-selected,compliant,False,,2560,1429,1.791,462812,,,,keep,,assets/images/projects/csun/selected-20260923-02.webp
 epicstech-10f,Epic Tech,floorplan.jpg,floorplan,reserved,False,,1626,1125,1.445,145914,,,,reserve（平面圖獨立 section，暫不顯示）,,assets/images/projects/epicstech-10f/floorplan.jpg
 epicstech-10f,Epic Tech,page-01.jpg,legacy-page,non-compliant,False,,1626,1125,1.445,107265,簡報 logo 頁／封面截圖,,,discard-from-gallery（logo 頁，不進相簿）,,assets/images/projects/epicstech-10f/page-01.jpg
 epicstech-10f,Epic Tech,render-01.jpg,legacy-render,non-compliant,False,,1626,1125,1.445,222247,簡報截圖：內嵌平面圖／浮水印／底部留白,,,reference-only（構圖參考；非本輪必補視角）,,assets/images/projects/epicstech-10f/render-01.jpg

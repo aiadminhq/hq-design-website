@@ -135,7 +135,7 @@
 - JSON-LD（Organization + GeneralContractor）內容不變。
 - hreflang 3 條、canonical、OG、GA4、`ga4.js` 不變。
 - 所有 CTA 連結目標不變（contact、projects、services、local-partner、office-reinstatement）。
-- 不出現志聖（C.SUN）任何文字或圖片。
+- 不出現已下架客戶的任何文字或圖片。
 - EN 與 zh 同一個 PR 一起改。
 
 建議**加的**（需要你同意）：

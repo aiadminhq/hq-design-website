@@ -9,6 +9,36 @@
       "source": "/zh/projects/csun.html",
       "destination": "/zh/projects.html",
       "statusCode": 301
+    },
+    {
+      "source": "/reinstatement-request.html",
+      "destination": "/office-reinstatement-request.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/reinstatement-thanks.html",
+      "destination": "/office-reinstatement-thanks.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/reinstatement.html",
+      "destination": "/office-reinstatement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/hq-design-toolkit",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/hq-design-toolkit/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/hq-design-toolkit/index.html",
+      "destination": "/",
+      "statusCode": 301
     }
   ]
 }
