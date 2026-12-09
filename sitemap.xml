@@ -269,6 +269,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.hqdesign.tw/guides/100-ping-office.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+  </url>
+  <url>
+    <loc>https://www.hqdesign.tw/zh/guides/100-ping-office.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+  </url>
+  <url>
     <loc>https://www.hqdesign.tw/zh/office-reinstatement-request.html</loc>
     <priority>0.5</priority>
   </url>
