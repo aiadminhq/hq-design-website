@@ -25,6 +25,7 @@ coverage
 /*
 !projects
 !zh
+!guides
 !assets
 !*.html
 !sitemap.xml

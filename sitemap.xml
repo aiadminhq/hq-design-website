@@ -251,7 +251,7 @@
   </url>
   <url>
     <loc>https://www.hqdesign.tw/office-reinstatement.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -260,13 +260,29 @@
   </url>
   <url>
     <loc>https://www.hqdesign.tw/zh/office-reinstatement.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.hqdesign.tw/zh/guides/office-move-out-handover.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hqdesign.tw/guides/100-ping-office.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+  </url>
+  <url>
+    <loc>https://www.hqdesign.tw/zh/guides/100-ping-office.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/guides/100-ping-office.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/guides/100-ping-office.html"/>
   </url>
   <url>
     <loc>https://www.hqdesign.tw/zh/office-reinstatement-request.html</loc>
@@ -287,5 +303,21 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/server-room-fit-out.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/server-room-fit-out.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/server-room-fit-out.html"/>
+  </url>
+  <url>
+    <loc>https://www.hqdesign.tw/design-and-build.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/design-and-build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/design-and-build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/design-and-build.html"/>
+  </url>
+  <url>
+    <loc>https://www.hqdesign.tw/zh/design-and-build.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hqdesign.tw/design-and-build.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hqdesign.tw/zh/design-and-build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hqdesign.tw/design-and-build.html"/>
   </url>
 </urlset>
