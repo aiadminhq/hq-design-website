@@ -242,8 +242,8 @@
               <input type="text" id="rs-building" name="building_name" autocomplete="off">
             </div>
             <div class="form-group">
-              <label for="rs-area">Floor area in ping (1 ping ≈ 3.3 m²) <span class="rs-opt">A rough figure is fine</span></label>
-              <input type="number" id="rs-area" name="area_ping" min="0" step="1" inputmode="decimal" placeholder="e.g. 120">
+              <label for="rs-area">Approx. space size (ping) <span class="rs-opt">A rough figure is fine · 1 ping ≈ 3.3 m²</span></label>
+              <input type="text" id="rs-area" name="area_ping" placeholder="e.g. 120" autocomplete="off">
             </div>
           </div>
           <div class="form-group">
@@ -417,8 +417,8 @@
               <input type="text" id="rs-new-address" name="new_site_address" autocomplete="off">
             </div>
             <div class="form-group">
-              <label for="rs-new-area">New office floor area (ping)</label>
-              <input type="number" id="rs-new-area" name="new_site_area" min="0" step="1" inputmode="decimal">
+              <label for="rs-new-area">Approx. new office size (ping)</label>
+              <input type="text" id="rs-new-area" name="new_site_area" placeholder="e.g. 120" autocomplete="off">
             </div>
           </div>
 
@@ -465,8 +465,8 @@
     </div>
     <div class="form-row">
       <div class="form-group">
-        <label data-rs-for="area_ping">Floor area in ping <span class="rs-opt">A rough figure is fine</span></label>
-        <input type="number" data-rs-field="area_ping" min="0" step="1" inputmode="decimal">
+        <label data-rs-for="area_ping">Approx. space size (ping) <span class="rs-opt">A rough figure is fine</span></label>
+        <input type="text" data-rs-field="area_ping" placeholder="e.g. 120" autocomplete="off">
       </div>
       <div class="form-group">
         <label data-rs-for="lease_end"><span data-rs-lease-label>Lease end date</span></label>
